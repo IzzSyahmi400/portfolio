@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# env files — NEVER commit these
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# misc
+.DS_Store
+*.log
+portfolio-data.json
+
+# dev tools
+.playwright-mcp/
+.superpowers/
+scripts/
