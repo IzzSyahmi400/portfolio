@@ -12,15 +12,12 @@
         "@fortawesome/fontawesome-svg-core": "^7.2.0",
         "@fortawesome/free-solid-svg-icons": "^7.2.0",
         "@fortawesome/react-fontawesome": "^3.3.1",
-        "@react-three/drei": "^10.7.7",
-        "@react-three/fiber": "^9.6.1",
         "@supabase/supabase-js": "^2.106.2",
         "bcryptjs": "^2.4.3",
         "jose": "^5.2.0",
         "next": "^14.2.0",
         "react": "^18.3.0",
-        "react-dom": "^18.3.0",
-        "three": "^0.184.0"
+        "react-dom": "^18.3.0"
     },
     "devDependencies": {
         "@types/bcryptjs": "^2.4.6",
